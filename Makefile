@@ -36,7 +36,7 @@ lock:  ## Gera/atualiza o uv.lock
 	$(UV) lock
 
 export:  ## Exporta requirements.txt (para quem usa pip)
-	$(UV) export --locked --no-dev --no-hashes -o requirements.txt
+	$(UV) export --no-hashes --frozen -o requirements.txt
 
 # --- Pipeline ---------------------------------------------------------------
 ingest:  ## Baixa SGS + Focus para data/bronze (idempotente; FORCE=1 refaz o snapshot do dia)
