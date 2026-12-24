@@ -138,7 +138,7 @@ coverage==7.16.2 ; python_full_version < '3.11'
     # via pytest-cov
 coverage==7.18.0 ; python_full_version >= '3.11'
     # via pytest-cov
-cryptography==50.0.2 ; python_full_version < '3.11'
+cryptography==51.0.1 ; python_full_version < '3.11'
     # via
     #   google-auth
     #   mlflow
@@ -229,9 +229,9 @@ gitpython==3.2.1
     # via mlflow-skinny
 google-auth==2.63.7
     # via databricks-sdk
-graphene==3.4
+graphene==3.4.3
     # via mlflow
-graphql-core==3.2.14
+graphql-core==3.3.2
     # via
     #   graphene
     #   graphql-relay
@@ -243,7 +243,7 @@ griffelib==2.3.0 ; python_full_version < '3.11'
     # via mkdocstrings-python
 griffelib==2.4.1 ; python_full_version >= '3.11'
     # via mkdocstrings-python
-gunicorn==26.2.0 ; python_full_version < '3.11' and sys_platform != 'win32'
+gunicorn==27.0.1 ; python_full_version < '3.11' and sys_platform != 'win32'
     # via mlflow
 gunicorn==27.0.1 ; python_full_version >= '3.11' and sys_platform != 'win32'
     # via mlflow
@@ -381,7 +381,7 @@ llvmlite==0.50.0
     # via numba
 mako==1.4.3
     # via alembic
-mando==0.7.1
+mando==0.8.2
     # via radon
 markdown==3.10.3 ; python_full_version < '3.11'
     # via
@@ -995,7 +995,7 @@ starlette==1.11.2 ; python_full_version >= '3.11'
     # via
     #   fastapi
     #   mlflow-skinny
-statsforecast==2.0.1
+statsforecast==2.1.1
     # via previsao-ipca-backtest
 statsmodels==0.15.0
     # via statsforecast
