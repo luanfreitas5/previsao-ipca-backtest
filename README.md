@@ -4,7 +4,7 @@
 [![codecov](https://codecov.io/gh/luanfreitas5/previsao-ipca-backtest/graph/badge.svg)](https://codecov.io/gh/luanfreitas5/previsao-ipca-backtest)
 [![docs](https://github.com/luanfreitas5/previsao-ipca-backtest/actions/workflows/docs.yml/badge.svg)](https://luanfreitas5.github.io/previsao-ipca-backtest/)
 [![License](https://img.shields.io/github/license/luanfreitas5/previsao-ipca-backtest)](LICENSE)
-![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-blue) <!-- = matriz do tests.yml -->
+![Python](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue) <!-- = matriz do CI (tests.yml) -->
 
 > **Resultado:** o melhor modelo, **AutoARIMA**, atinge RMSE = **0,334 p.p. (IC 95%: 0,294–0,377)** no horizonte de 1 mês contra **0,412 (0,366–0,456)** do baseline ingênuo (último valor), em 200 origens mensais desde jan/2010. Mas o **Boletim Focus** tem **0,257 (0,220–0,293)** e vence com significância (Diebold-Mariano, p < 0,001); só em 6 e 12 meses o AutoARIMA empata estatisticamente com ele.
 
